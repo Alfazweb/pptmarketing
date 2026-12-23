@@ -41,9 +41,19 @@ export default function V3Slide01() {
           </span>
         </div>
 
-        <span className="rounded-lg border border-[#e5e7eb] bg-[#f9fafb] px-3.5 py-1.5 text-[16px] font-semibold text-[#111827] tabular-nums">
-          01 / 12
-        </span>
+        <div className="flex items-center gap-5">
+          <a
+            href="https://globalai.ayurrishi.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[15px] font-semibold text-[#0038FF] hover:underline"
+          >
+            globalai.ayurrishi.in
+          </a>
+          <span className="rounded-lg border border-[#e5e7eb] bg-[#f9fafb] px-3.5 py-1.5 text-[16px] font-semibold text-[#111827] tabular-nums">
+            01 / 12
+          </span>
+        </div>
       </header>
 
       {/* Main Split Hero: About Us + Big Editorial Visual */}
@@ -51,7 +61,7 @@ export default function V3Slide01() {
         <div>
           <div className="mb-7 inline-flex items-center gap-2.5 rounded-full border border-[#ddd6fe] bg-[#f5f3ff] px-4 py-2 text-[15px] font-semibold text-[#5b21b6]">
             <span className="h-2.5 w-2.5 rounded-full bg-[#059669]" />
-            By Ayurrishi Global AI · 100% Encrypted &amp; RBAC Secured
+            Global AI · 100% Encrypted &amp; RBAC Secured
           </div>
 
           <h1 className="text-[84px] font-semibold leading-[1.02] tracking-[-0.04em] text-[#0a0b0f]">

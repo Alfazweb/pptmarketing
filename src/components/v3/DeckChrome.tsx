@@ -4,32 +4,41 @@ import React from "react";
 import { Check, AlertCircle } from "lucide-react";
 
 export function LPWordmark({ dark = false }: { dark?: boolean }) {
+  const ringColor = dark ? "#FFFFFF" : "#071D49";
+  const accentBlue = dark ? "#3B82F6" : "#0038FF";
   return (
-    <div className="flex items-center gap-3.5">
-      <div
-        className={`flex h-10 w-10 items-center justify-center rounded-xl ${
-          dark ? "bg-white text-[#090a0e]" : "bg-[#090a0e] text-white"
-        }`}
-      >
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M3 12h4l3-7 4 14 3-7h4" />
-        </svg>
-      </div>
-      <div className="leading-none">
-        <div
-          className={`text-[22px] font-bold tracking-[-0.025em] ${
-            dark ? "text-white" : "text-[#0a0b0f]"
+    <div className="flex items-center gap-3">
+      <svg width="38" height="38" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        {/* Split-ring outer arcs matching Global AI brand mark */}
+        <path
+          d="M 10.2 31.8 A 16.5 16.5 0 0 1 29.8 8.6"
+          stroke={ringColor}
+          strokeWidth="6.2"
+          strokeLinecap="butt"
+        />
+        <path
+          d="M 37.8 16.2 A 16.5 16.5 0 0 1 18.2 39.4"
+          stroke={ringColor}
+          strokeWidth="6.2"
+          strokeLinecap="butt"
+        />
+        {/* Electric royal blue center dot */}
+        <circle cx="24" cy="24" r="7.2" fill={accentBlue} />
+      </svg>
+      <div className="flex items-baseline gap-1.5 leading-none tracking-[-0.03em]">
+        <span
+          className={`text-[26px] font-bold ${
+            dark ? "text-white" : "text-[#071D49]"
           }`}
         >
-          LeadPulse
-        </div>
-        <div
-          className={`mt-0.5 text-[12px] font-medium ${
-            dark ? "text-white/50" : "text-[#6b7280]"
-          }`}
+          Global
+        </span>
+        <span
+          className="text-[26px] font-bold"
+          style={{ color: accentBlue }}
         >
-          By Ayurrishi Global AI
-        </div>
+          AI
+        </span>
       </div>
     </div>
   );

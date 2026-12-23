@@ -111,8 +111,23 @@ export default function V3Slide12() {
             <p className="mt-2.5 text-[17px] text-white/70">
               Trusted by 45+ brands · TLS 1.3 encrypted · Strict RBAC isolation · Zero data sharing policy.
             </p>
-            <div className="mt-6 inline-flex items-center gap-2.5 rounded-lg bg-white px-6 py-3.5 text-[15px] font-semibold text-[#0a0b0f]">
-              Schedule Pilot Onboarding <ArrowRight className="h-4 w-4" />
+            <div className="mt-6 flex items-center gap-5">
+              <a
+                href="https://globalai.ayurrishi.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2.5 rounded-lg bg-white px-6 py-3.5 text-[15px] font-semibold text-[#0a0b0f] transition hover:bg-white/90"
+              >
+                Schedule Pilot Onboarding <ArrowRight className="h-4 w-4" />
+              </a>
+              <a
+                href="https://globalai.ayurrishi.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[15px] font-medium text-[#34d399] hover:underline"
+              >
+                globalai.ayurrishi.in
+              </a>
             </div>
           </div>
         </div>
