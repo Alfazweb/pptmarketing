@@ -14,10 +14,10 @@ const STEPS = [
 export default function V3Slide12() {
   return (
     <SlideFrame
-      section="Collaboration & 7-Day Launch Plan"
-      title="Go live in 7 days — start with one funnel"
-      subtitle="Built-in live screen annotation lets leadership draw action plans directly over real revenue charts."
-      num="12"
+      section="Zero-Risk Start · Live in 7 Days"
+      title="Test us on one funnel. Keep every rupee we recover."
+      subtitle="Next Monday at 9:00 AM, your first live briefing arrives — complete with War Room screen annotations for your team."
+      num="17"
       dark
     >
       {/* 7-Day Flowing Roadmap */}

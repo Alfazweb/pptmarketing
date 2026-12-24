@@ -21,11 +21,11 @@ export default function V3Slide03() {
   ];
   return (
     <SlideFrame
-      section="Operational Contrast"
-      title="Before vs. After LeadPulse"
+      section="Your Two Futures"
+      title={t("Same business. Two completely different days.", "Same business. Two completely different days.")}
       subtitle={t(
-        "Ek nazar mein farak dekhiye — manual confusion se autonomous clarity tak.",
-        "See the shift at a glance — from fragmented manual operations to autonomous clarity."
+        "Ek taraf 60+ hrs/week ki daily firefighting — doosri taraf 24×7 calm, predictable, automated profit.",
+        "60+ hours a week firefighting scattered tools — or calm, predictable profit running 24×7."
       )}
       num="03"
     >

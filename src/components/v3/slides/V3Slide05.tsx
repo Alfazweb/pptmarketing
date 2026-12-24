@@ -7,10 +7,10 @@ import { SlideFrame } from "@/components/v3/DeckChrome";
 export default function V3Slide05() {
   return (
     <SlideFrame
-      section="Multi-Tenant Enterprise Scale"
-      title="One RBAC portal for every company and category"
-      subtitle="Strict data isolation at the workspace and funnel level, with a consolidated Master View for leadership."
-      num="10"
+      section="Built to Scale With You · 45+ Brands"
+      title="10 companies. One login. Zero data mixing."
+      subtitle="Every brand and vertical stays strictly isolated under TLS 1.3 & RBAC — while leadership sees the full ₹4.82 Cr+ picture live."
+      num="11"
     >
       <div className="relative h-[700px] w-full">
         <svg viewBox="0 0 1744 700" className="pointer-events-none absolute inset-0 h-full w-full" fill="none">

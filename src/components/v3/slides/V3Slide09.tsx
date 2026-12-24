@@ -23,10 +23,10 @@ const FUNNELS = [
 export default function V3Slide09() {
   return (
     <SlideFrame
-      section="Financial Reconciliation & Funnel Health"
-      title="Exact settlement waterfall and landing page diagnostics"
-      subtitle="Audit every rupee from Gross Capture to Net Bank Credit while isolating underperforming checkout routes."
-      num="09"
+      section="Cashflow & Checkout Health"
+      title="Know every rupee deducted — and every page leaking buyers"
+      subtitle="Reconcile Gross Capture to Net Bank Settlement (97.3%) and catch low-converting landing pages before ad spend burns."
+      num="10"
     >
       <div className="grid h-[700px] grid-cols-[0.95fr_1.05fr] gap-8">
         <div className="flex flex-col justify-between gap-6">

@@ -15,10 +15,10 @@ const GROUPS = [
 export default function V3Slide10() {
   return (
     <SlideFrame
-      section="Lead Management & Journey 360°"
-      title="One row per customer across 31 live data columns"
-      subtitle="Click any journey to inspect full timeline, video creative, payment retries, AI call audio, and WhatsApp history."
-      num="11"
+      section="Product 04 of 05 · Human + AI CRM"
+      title="AI filters thousands of leads. Your team closes only hot buyers."
+      subtitle="One row per customer across 31 live columns — plus one-click AI revival for 2-year-old dormant databases."
+      num="15"
       dark
     >
       <div className="grid grid-cols-5 gap-4">

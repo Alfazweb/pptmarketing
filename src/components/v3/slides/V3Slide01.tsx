@@ -51,7 +51,7 @@ export default function V3Slide01() {
             globalai.ayurrishi.in
           </a>
           <span className="rounded-lg border border-[#e5e7eb] bg-[#f9fafb] px-3.5 py-1.5 text-[16px] font-semibold text-[#111827] tabular-nums">
-            01 / 12
+            01 / 17
           </span>
         </div>
       </header>
@@ -64,10 +64,12 @@ export default function V3Slide01() {
             Global AI · 100% Encrypted &amp; RBAC Secured
           </div>
 
-          <h1 className="text-[84px] font-semibold leading-[1.02] tracking-[-0.04em] text-[#0a0b0f]">
-            {t("10x Growth ka", "The 10x Growth")}
+          <h1 className="text-[76px] font-semibold leading-[1.04] tracking-[-0.04em] text-[#0a0b0f]">
+            {t("Growing Sales,", "Growing Sales,")}
             <br />
-            <span className="text-[#5b21b6]">{t("AI Engine.", "AI Revenue OS.")}</span>
+            {t("Tight Margins?", "Tight Margins?")}
+            <br />
+            <span className="text-[#5b21b6]">{t("AI Autopilot Lagao.", "Run on AI Autopilot.")}</span>
           </h1>
 
           <p className="mt-7 max-w-[700px] text-[28px] font-normal leading-[1.4] text-[#4b5563]">

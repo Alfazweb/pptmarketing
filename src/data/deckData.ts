@@ -9,140 +9,25 @@ export interface SlideMetaV2 {
 }
 
 /**
- * Ordered by Human Buyer Psychology:
- * Identity -> Pain -> Contrast -> AHA Map -> AI Magic -> Hard Proof -> Scale -> Depth -> Low-Risk Close
+ * Clean 5-Act Story Sequence (17 Slides):
+ * Act I (01-04) Story -> Act II (05-08) System -> Act III (09-11) Proof -> Act IV (12-16) 5 Products + Custom -> Act V (17) Close
  */
 export const DECK_META_V2: SlideMetaV2[] = [
-  {
-    id: 1,
-    title: "LeadPulse — 10x Growth ka AI Engine",
-    shortTitle: "Identity",
-    tag: "Hook",
-    presenterQuestion:
-      "\"Sir, agar main aapse puchu ki aaj kitna Ad Spend hua, kitna bank mein aaya aur kitna loss hua — kitne seconds lagenge batane mein?\"",
-    presenterQuestionEn:
-      "\"If I ask you right now how much you spent on ads today, how much settled in the bank, and where money leaked — how long would it take to answer?\"",
-    talkingPoint:
-      "Introduce Ayurrishi Global AI & LeadPulse as one unified AI Revenue OS replacing 10+ tools.",
-  },
-  {
-    id: 2,
-    title: "5 Leaks Silently Draining Revenue",
-    shortTitle: "The Pain",
-    tag: "PAS",
-    presenterQuestion:
-      "\"In 5 mein se kaunsi problem aaj aapke business mein sabse zyada paisa leak kar rahi hai?\"",
-    presenterQuestionEn:
-      "\"Out of these five blind spots, which one is currently leaking the most revenue in your business?\"",
-    talkingPoint:
-      "Pause & listen. Let the buyer self-identify their #1 pain before you pitch any feature.",
-  },
-  {
-    id: 3,
-    title: "Before vs After LeadPulse",
-    shortTitle: "Contrast",
-    tag: "Desire",
-    presenterQuestion:
-      "\"Aaj aapki team Left side (8 scattered tools) pe kaam kar rahi hai ya Right side (1 AI OS) pe?\"",
-    presenterQuestionEn:
-      "\"Is your team operating on the left side (fragmented tools) or the right side (one unified AI OS) today?\"",
-    talkingPoint:
-      "Create emotional contrast between stressed manual tracking and calm automated clarity.",
-  },
-  {
-    id: 4,
-    title: "Complete Closed-Loop Enterprise Tree",
-    shortTitle: "Live Tree",
-    tag: "AHA Map",
-    presenterQuestion:
-      "\"Dekhiye kaise Meta, Razorpay, 3 WhatsApp channels, Zoom, Sales Sheets aur CEO AI ek hi loop mein connected hain.\"",
-    presenterQuestionEn:
-      "\"Here is how Meta Ads, Razorpay, all 3 WhatsApp channels, Zoom, Sales Google Sheets, and the Executive AI run in one closed loop.\"",
-    talkingPoint:
-      "Trace left → right AND highlight the green feedback bus updating LeadPulse Brain in real time.",
-  },
-  {
-    id: 5,
-    title: "3:00 AM AI Recovery Tree",
-    shortTitle: "3 AM AI",
-    tag: "Magic #1",
-    presenterQuestion:
-      "\"Raat ke 3 baje UPI fail ho ya form drop ho — aapki team soti hai ya AI call karke link bhejta hai?\"",
-    presenterQuestionEn:
-      "\"When a UPI checkout fails at 3:00 AM, does your team wait until morning — or does AI call and recover it instantly?\"",
-    talkingPoint:
-      "Walk YES (WA payment link) vs NO (WA objection AI) vs AI Exhausted (Sales Team Google Sheet).",
-  },
-  {
-    id: 6,
-    title: "Automation Hub & CEO WhatsApp AI",
-    shortTitle: "CEO AI",
-    tag: "Magic #2",
-    presenterQuestion:
-      "\"Loss dikhe toh 5 managers ko call karna better hai, ya seedha WhatsApp AI se puchna 'Loss kyun hua?'\"",
-    presenterQuestionEn:
-      "\"When revenue dips, would you rather chase five managers — or ask your WhatsApp AI for the exact root cause in seconds?\"",
-    talkingPoint:
-      "Daily 9 AM briefing + Signed A4 PDF + live root-cause analyst in the founder's pocket.",
-  },
-  {
-    id: 7,
-    title: "Unified Command Center",
-    shortTitle: "Dashboard",
-    tag: "Proof #1",
-    presenterQuestion:
-      "\"Meta alag aur Razorpay alag kholna band — asli net profit ek screen pe kaisa lagega?\"",
-    talkingPoint:
-      "Show Gross ₹4.02L vs Net ₹3.91L, 1.60x true ROAS, and live checkout conversion funnel.",
-  },
-  {
-    id: 8,
-    title: "Exact Video-to-Bank ROAS Attribution",
-    shortTitle: "Video ROAS",
-    tag: "Proof #2",
-    presenterQuestion:
-      "\"Kya aap exact bata sakte hain kaunsa Meta video 2.45x ROAS de raha hai aur kaunsa ₹4,945 jala raha hai?\"",
-    talkingPoint:
-      "UTM travels into Razorpay order notes — pause losing videos immediately and scale winners.",
-  },
-  {
-    id: 9,
-    title: "Razorpay Waterfall & Funnel Health",
-    shortTitle: "Finance",
-    tag: "Proof #3",
-    presenterQuestion:
-      "\"Kisi landing page pe 96% conversion hai aur kisi pe 71% — kya exact page-wise failure dikhta hai?\"",
-    talkingPoint:
-      "Gross → MDR Fee → 18% GST → Net Settlement (97.3%) + instant leaky landing page alerts.",
-  },
-  {
-    id: 10,
-    title: "Multi-Company & Category Portal",
-    shortTitle: "Multi-Brand",
-    tag: "Scale",
-    presenterQuestion:
-      "\"Multiple brands aur funnels ko ek login mein isolated dekhte hain ya alag dashboards mein?\"",
-    talkingPoint:
-      "1 RBAC Login → 3 Companies → Isolated Categories → ₹50.18L consolidated Master View.",
-  },
-  {
-    id: 11,
-    title: "31-Column Journey 360° & Old Data Revival",
-    shortTitle: "Journey 360°",
-    tag: "Depth",
-    presenterQuestion:
-      "\"Aapka 2 saal purana dead database kitne lakh/crore ka hidden revenue hai?\"",
-    talkingPoint:
-      "1 Row = 1 Customer across 5 pillars + bulk AI Voice/WA campaigns on dormant leads.",
-  },
-  {
-    id: 12,
-    title: "Team War Room · 7-Day Launch · Pilot",
-    shortTitle: "Launch",
-    tag: "Close",
-    presenterQuestion:
-      "\"Is Monday start karein — kya next Monday 9 AM pe aap pehla live AI Revenue Briefing chahte hain?\"",
-    talkingPoint:
-      "Show live drawing on dashboard for team huddles + low-risk 30-day pilot on 1 funnel.",
-  },
+  { id: 1, title: "Growing Sales, Tight Margins? Run on AI Autopilot", shortTitle: "Cover", tag: "Act I", presenterQuestion: "\"Sir, sales badh rahi hai par margin tight hai — daily firefighting mein kitna time jata hai?\"", presenterQuestionEn: "\"Sales may be growing while margins stay tight — how many hours a week go into firefighting?\"", talkingPoint: "Global AI authority: 45+ brands, ₹4.82 Cr+ tracked, TLS 1.3 secured." },
+  { id: 2, title: "Founder Knowledge Is Not Company Execution", shortTitle: "Bottleneck", tag: "Act I", presenterQuestion: "\"25–35% revenue chupchap slip hota hai — in 5 mein se kaunsa leak sabse mehenga pad raha hai?\"", presenterQuestionEn: "\"25–35% of revenue slips silently — which of these five leaks costs you the most?\"", talkingPoint: "Pause and let the buyer identify their #1 leak." },
+  { id: 3, title: "Before vs. After LeadPulse", shortTitle: "Contrast", tag: "Act I", presenterQuestion: "\"Aaj aapki team Left side (manual chaos) pe hai ya Right side (AI autopilot) pe?\"", presenterQuestionEn: "\"Does today feel closer to firefighting (left) or AI autopilot (right)?\"", talkingPoint: "Clear visual contrast: stressed vs calm automated growth." },
+  { id: 4, title: "Operating Model & 5-Department Framework", shortTitle: "5-Depts", tag: "Act I", presenterQuestion: "\"Staff use karega? Margin safe rahega? Data secure hoga? Teeno ka straight answer dekhiye.\"", presenterQuestionEn: "\"Will staff adopt it, protect margins, and keep data secure? Here are the straight answers.\"", talkingPoint: "Handle objections before demoing the system." },
+  { id: 5, title: "Universal Closed-Loop Tree (8+ Data Sources)", shortTitle: "Live Tree", tag: "Act II", presenterQuestion: "\"Meta, Google, LinkedIn, Shopify, Razorpay, Stripe, Inbound Calls ya Custom API — sab ek hi closed loop mein connected.\"", presenterQuestionEn: "\"Meta, Google, LinkedIn, Shopify, Razorpay, Stripe, Inbound Calls, or any custom API — all wired in one closed loop.\"", talkingPoint: "Point out all 8 universal sources + bottom green return bus back into LeadPulse Brain." },
+  { id: 6, title: "3:00 AM AI Recovery Tree", shortTitle: "3 AM AI", tag: "Act II", presenterQuestion: "\"Raat ke 3 baje UPI fail ho — AI call karke WA link bhejta hai, warna Sales Sheet mein push!\"", presenterQuestionEn: "\"When UPI fails at 3:00 AM, AI calls immediately and escalates exhausted leads to Sales Google Sheets.\"", talkingPoint: "YES (WA pay link) · NO (WA objection AI) · AI Exhausted (Google Sheets)." },
+  { id: 7, title: "Automation Hub & CEO WhatsApp AI", shortTitle: "CEO AI", tag: "Act II", presenterQuestion: "\"Loss dikhe toh 5 managers ko call karna better hai ya seedha WhatsApp AI se puchna 'Loss kyun hua?'\"", presenterQuestionEn: "\"Would you rather chase five managers — or ask your WhatsApp AI for the root cause?\"", talkingPoint: "Custom Daily/3-Day/7-Day reports + Signed A4 PDF." },
+  { id: 8, title: "Interactive Unified Command Center", shortTitle: "Dashboard", tag: "Act II", presenterQuestion: "\"Abhi live click karke dekhiye — Meta Ads, Razorpay aur Unified Overview ek screen par.\"", presenterQuestionEn: "\"Click between Unified Overview, Meta Ads, and Razorpay — every metric updates live.\"", talkingPoint: "Click tabs and hover the live daily chart during the pitch." },
+  { id: 9, title: "Exact Video-to-Bank ROAS Attribution", shortTitle: "Video ROAS", tag: "Act III", presenterQuestion: "\"Kaunsa exact video 2.45x ROAS de raha hai aur kaunsa ₹4,945 jala raha hai?\"", presenterQuestionEn: "\"Which video creative drove 2.45x ROAS versus burned ₹4,945 with zero sales?\"", talkingPoint: "UTM stitched to Razorpay order notes proves true profit." },
+  { id: 10, title: "Razorpay Waterfall & Funnel Health", shortTitle: "Finance", tag: "Act III", presenterQuestion: "\"Kisi landing page pe 96% conversion hai aur kisi pe 71% — page-wise failure dikhta hai?\"", presenterQuestionEn: "\"One page converts at 96% while another drops to 71% — can you isolate failures today?\"", talkingPoint: "Gross → Fee → 18% GST → Net Settlement (97.3%)." },
+  { id: 11, title: "Multi-Company & Category Portal", shortTitle: "Multi-Brand", tag: "Act III", presenterQuestion: "\"45+ brands ki tarah apne saare verticals ko ek hi RBAC portal mein isolated dekhiye.\"", presenterQuestionEn: "\"Manage every brand inside one RBAC-secured executive gateway.\"", talkingPoint: "₹4.82 Cr+ consolidated portfolio with zero data sharing." },
+  { id: 12, title: "Product 1: AI Agents (Calls + WA + Email)", shortTitle: "AI Agents", tag: "Act IV", presenterQuestion: "\"32+ languages aur <10 second response — conversion kitna jump karega?\"", presenterQuestionEn: "\"What happens when every enquiry gets answered in under 10 seconds across 32+ languages?\"", talkingPoint: "98% WA opens · 3× conversion lift." },
+  { id: 13, title: "Product 2: AI Automated Lead Management", shortTitle: "Lead Mgmt", tag: "Act IV", presenterQuestion: "\"Ad click se welcome message aur ERP sync tak — kya aaj yeh 6 steps automated hain?\"", presenterQuestionEn: "\"From click to welcome message and ERP sync — are all 6 steps automated today?\"", talkingPoint: "1-click ERP/CRM sync + Daily/Weekly reports." },
+  { id: 14, title: "Product 3: Daily Task AI-Tracker", shortTitle: "Task Tracker", tag: "Act IV", presenterQuestion: "\"Pending tasks pe AI khud staff ko call karke follow-up leta hai!\"", presenterQuestionEn: "\"AI automatically calls staff on pending tasks and alerts managers on gaps.\"", talkingPoint: "Attendance, geo-location & privacy-first RBAC." },
+  { id: 15, title: "Product 4: Human + AI CRM · Journey 360°", shortTitle: "AI CRM", tag: "Act IV", presenterQuestion: "\"AI hazaron leads filter kare aur sales team sirf hot buyers close kare!\"", presenterQuestionEn: "\"AI filters thousands of leads so reps close only high-intent buyers.\"", talkingPoint: "31 live columns + 2-year old database revival." },
+  { id: 16, title: "Our 5 Core Products + 100% Custom Build", shortTitle: "All 5 + Custom", tag: "Act IV", presenterQuestion: "\"In 5 products ke alawa bhi kuch custom chahiye? Hum khud code karke aapke business ke liye banate hain!\"", presenterQuestionEn: "\"Need anything custom beyond these 5 products? Our engineers build it to fit your exact workflow.\"", talkingPoint: "Strong closing assurance: plug-and-play OR fully bespoke." },
+  { id: 17, title: "War Room Annotate · 7-Day Launch · 1:1 Pilot", shortTitle: "Close", tag: "Act V", presenterQuestion: "\"Chaliye 1 funnel pe 30-day pilot karke dikhate hain — agle Monday pehla live AI briefing.\"", presenterQuestionEn: "\"Let's run a 30-day pilot on one funnel — next Monday morning, your first live briefing arrives.\"", talkingPoint: "Show live drawing War Room mode + link to https://globalai.ayurrishi.in/." },
 ];

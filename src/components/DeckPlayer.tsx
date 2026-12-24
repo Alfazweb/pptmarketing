@@ -25,21 +25,36 @@ import V3Slide09 from "@/components/v3/slides/V3Slide09";
 import V3Slide10 from "@/components/v3/slides/V3Slide10";
 import V3Slide11 from "@/components/v3/slides/V3Slide11";
 import V3Slide12 from "@/components/v3/slides/V3Slide12";
+import V3Slide13Framework from "@/components/v3/slides/V3Slide13Framework";
+import V3Slide15AIAgents from "@/components/v3/slides/V3Slide15AIAgents";
+import V3Slide16LeadMgmt from "@/components/v3/slides/V3Slide16LeadMgmt";
+import V3Slide17TaskTracker from "@/components/v3/slides/V3Slide17TaskTracker";
+import V3Slide18AllProducts from "@/components/v3/slides/V3Slide18AllProducts";
 
-// Ordered by Human Buyer Psychology: Identity -> Pain -> Contrast -> Big Picture -> Magic AI -> Hard Proof -> Scale -> Close
+// Clean 5-Act Story Pattern (17 Slides):
+// Act I   (01-04): Story, Bottleneck, Contrast, Objections & 5-Dept Model
+// Act II  (05-08): Live Closed-Loop System (8+ Sources), 3 AM AI, CEO AI, Live Dashboard
+// Act III (09-11): Hard Proof (Video ROAS, Settlement Waterfall, Multi-Brand Scale)
+// Act IV  (12-16): Our 5 Products Dedicated Spotlights + 100% Custom Build Promise
+// Act V   (17):    War Room Annotate + 7-Day Roadmap + Low-Risk Pilot Close
 const SLIDES_V3 = [
-  V3Slide01, // 1. Identity & Hook (Ayurrishi Global AI + Humanoid AI)
-  V3Slide02, // 2. Pain Agitation (5 Revenue Leaks)
-  V3Slide03, // 3. Desire / Contrast (Before vs After)
-  V3Slide04, // 4. The "AHA!" Closed-Loop Enterprise Tree
-  V3Slide07, // 5. Magic Demo #1: 3:00 AM AI Recovery Tree
-  V3Slide11, // 6. Magic Demo #2: CEO WhatsApp AI Analyst
-  V3Slide06, // 7. Proof #1: Unified Command Center
-  V3Slide08, // 8. Proof #2: True Video ROAS Attribution
-  V3Slide09, // 9. Proof #3: Razorpay Waterfall & Landing Page Leaks
-  V3Slide05, // 10. Scale: Multi-Company & Category Portal
-  V3Slide10, // 11. Depth: 31-Col Journey 360° & 2-Yr Data Revival
-  V3Slide12, // 12. Team War Room Annotate + 7-Day Pilot Close
+  V3Slide01,            // 01
+  V3Slide02,            // 02
+  V3Slide03,            // 03
+  V3Slide13Framework,   // 04
+  V3Slide04,            // 05 (8+ Universal Sources Closed-Loop Tree)
+  V3Slide07,            // 06 (3:00 AM AI Recovery Tree)
+  V3Slide11,            // 07 (Automation Hub & CEO WhatsApp AI)
+  V3Slide06,            // 08 (Live Interactive Command Center)
+  V3Slide08,            // 09 (Video-to-Bank ROAS)
+  V3Slide09,            // 10 (Razorpay Waterfall & Funnels)
+  V3Slide05,            // 11 (Multi-Brand RBAC Portal)
+  V3Slide15AIAgents,    // 12 (Product 1: AI Agents)
+  V3Slide16LeadMgmt,    // 13 (Product 2: AI Lead Management)
+  V3Slide17TaskTracker, // 14 (Product 3: Daily Task AI-Tracker)
+  V3Slide10,            // 15 (Product 4: Human + AI CRM)
+  V3Slide18AllProducts, // 16 (All 5 Products + 100% Custom Build)
+  V3Slide12,            // 17 (War Room + 7-Day Roadmap + Close)
 ];
 
 function DeckPlayerInner() {

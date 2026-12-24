@@ -91,7 +91,7 @@ export function SlideFrame({
                 : "border-[#e5e7eb] bg-[#f9fafb] text-[#111827]"
             }`}
           >
-            {num} / 12
+            {num} / 17
           </span>
         </div>
       </header>

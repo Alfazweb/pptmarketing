@@ -3,14 +3,16 @@
 import React from "react";
 import { CheckCheck, Clock, FileText, Mail, MessageSquare } from "lucide-react";
 import { SlideFrame } from "@/components/v3/DeckChrome";
+import { useDeckLang } from "@/components/v3/LanguageContext";
 
 export default function V3Slide11() {
+  const { t } = useDeckLang();
   return (
     <SlideFrame
-      section="Automation Hub · Executive AI"
-      title="Automated briefings and a personal WhatsApp AI analyst"
-      subtitle="Schedule custom Daily, 3-Day, or 7-Day reports with signed A4 PDFs — then query losses directly over WhatsApp."
-      num="06"
+      section="Founder Autopilot · Zero Chasing"
+      title="Stop chasing 5 managers. Just ask your WhatsApp AI."
+      subtitle="Wake up to a signed daily A4 PDF briefing — and get the exact reason behind any drop in seconds."
+      num="07"
       dark
     >
       <div className="grid h-[700px] grid-cols-[1fr_1fr] gap-10">
@@ -73,16 +75,16 @@ export default function V3Slide11() {
               <div className="mb-1 text-[12px] font-semibold uppercase tracking-[0.06em] text-[#34d399]">
                 Daily Briefing · 09:00 AM IST
               </div>
-              Gross Revenue: <strong>₹4,02,740</strong> · Ad Spend: <strong>₹2,52,261</strong>
+              Gross Revenue: <strong>₹42,84,500</strong> · Ad Spend: <strong>₹17,85,200</strong>
               <br />
-              Alert: 2 ad sets dropped below 0.70x ROAS threshold.
+              Alert: {t("2 ad sets ne ROAS drop kiya (< 0.80x).", "2 ad sets dipped below 0.80x ROAS threshold.")}
               <div className="mt-2.5 inline-flex items-center gap-1.5 rounded bg-black/30 px-2.5 py-1 text-[12px] text-white/70">
                 <FileText className="h-3.5 w-3.5" /> Executive_Briefing.pdf
               </div>
             </div>
 
             <div className="ml-auto max-w-[78%] rounded-xl rounded-tr-sm bg-[#065f46] px-5 py-3.5 text-white">
-              Why did performance dip yesterday? Which campaign caused it?
+              {t("Kal revenue dip kyun hua? Kis ad ya funnel ki galti thi?", "Why did performance dip yesterday? Which campaign caused it?")}
               <div className="mt-1 flex items-center justify-end gap-1 text-[11px] text-white/60">
                 09:02 AM <CheckCheck className="h-3.5 w-3.5 text-[#7dd3fc]" />
               </div>
@@ -98,7 +100,7 @@ export default function V3Slide11() {
                 <li>• <strong>Team follow-up</strong> slowed 18% after 4:00 PM IST</li>
               </ul>
               <div className="mt-3 border-t border-white/10 pt-2.5 text-[14px] font-medium text-[#34d399]">
-                Recommended: Pause VW_56 and run AI Voice recovery on the ₹55,463 queue.
+                {t("Action: VW_56 pause karo & ₹6.4L failed pool pe AI Voice chalao.", "Recommended: Pause VW_56 and run AI Voice recovery on the ₹6.4L queue.")}
               </div>
             </div>
           </div>

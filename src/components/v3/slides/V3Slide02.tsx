@@ -48,11 +48,11 @@ export default function V3Slide02() {
   ];
   return (
     <SlideFrame
-      section="The Problem · Ask Your Buyer"
-      title="5 leaks that silently drain business revenue"
+      section="The Core Bottleneck"
+      title={t("Founder knowledge is not company execution", "Founder knowledge is not company execution")}
       subtitle={t(
-        "Har call ki shuruat mein sirf yeh 5 sawaal puchiye — customer khud bolenge 'Hume ye chahiye'.",
-        "Ask these five questions early — decision makers instantly recognize their own revenue leaks."
+        "Har mahine 25–35% revenue chupchap leak hota hai — yeh 5 sawaal puchiye, buyer khud samajh jayega.",
+        "25–35% of monthly revenue slips through silent gaps — ask these five questions before pitching."
       )}
       num="02"
     >

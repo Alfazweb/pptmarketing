@@ -9,10 +9,10 @@ export default function V3Slide07() {
   const { t } = useDeckLang();
   return (
     <SlideFrame
-      section="3:00 AM AI Recovery Tree"
-      title="How a failed payment converts automatically while you sleep"
-      subtitle="No waiting for morning shifts — Voice AI calls immediately and WhatsApp AI closes every objection."
-      num="05"
+      section="Instant Revenue Rescue · 24×7"
+      title="Every failed payment gets recovered — even at 3:00 AM"
+      subtitle="Your team sleeps while AI Voice calls in under 60 seconds and WhatsApp AI closes the objection automatically."
+      num="06"
       dark
     >
       <div className="relative h-[680px] rounded-3xl border border-white/[0.1] bg-[#0e1015]/85">

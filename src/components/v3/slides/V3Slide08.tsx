@@ -24,10 +24,10 @@ const PLACEMENTS = [
 export default function V3Slide08() {
   return (
     <SlideFrame
-      section="Meta Ads Intelligence"
-      title="Exact video-to-bank ROAS attribution via UTM"
-      subtitle="Every Meta click passes UTM parameters into Razorpay order notes, verifying profit beyond estimated pixel data."
-      num="08"
+      section="True Profit Attribution · Beyond Pixel"
+      title="Stop guessing which ad makes money — see real bank ROAS"
+      subtitle="Every ad click carries UTM straight into Razorpay order notes so you scale 2.45× winners and cut dead ads fast."
+      num="09"
     >
       {/* Clean Attribution Strip */}
       <div className="mb-8 flex items-center justify-between rounded-xl border border-[#e5e7eb] bg-[#fafafa] px-8 py-4 text-[15px] font-medium text-[#374151]">

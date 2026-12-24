@@ -89,16 +89,16 @@ export default function V3Slide04() {
   const { t } = useDeckLang();
   return (
     <SlideFrame
-      section="Complete Enterprise System Map"
-      title="Every channel, AI agent, and fallback — one live tree"
-      subtitle="Meta · Razorpay · 3 WhatsApp Channels · AI Voice · Zoom Webinar · Sales Google Sheets · CEO Assistant"
-      num="04"
+      section="How It All Connects · Live Closed Loop"
+      title="Every channel your business runs — wired into one brain"
+      subtitle="Meta, Google, Shopify, Razorpay, 3 WhatsApps, AI Voice, Zoom & Google Sheets — every outcome updates LeadPulse live."
+      num="05"
       dark
     >
       <div className="relative h-[748px] w-full">
         {/* Subtle Column / Layer Captions */}
         <div className="absolute left-[118px] top-[0px] -translate-x-1/2 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/40">
-          01 · Traffic &amp; Checkout
+          01 · Universal Sources (8+)
         </div>
         <div className="absolute left-[428px] top-[0px] -translate-x-1/2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#c4b5fd]">
           02 · Core Brain
@@ -115,15 +115,20 @@ export default function V3Slide04() {
 
         {/* Flowing Animated Bezier Tree Cables */}
         <svg viewBox="0 0 1760 748" className="pointer-events-none absolute inset-0 h-full w-full" fill="none">
-          {/* Inputs -> LeadPulse Core */}
+          {/* 8 Universal Inputs -> LeadPulse Core */}
           {[
-            { d: "M 226 140 C 295 140, 295 368, 320 368", c: "#3b82f6" },
-            { d: "M 226 368 L 320 368", c: "#8b5cf6" },
-            { d: "M 226 596 C 295 596, 295 368, 320 368", c: "#10b981" },
+            { d: "M 226 62 C 295 62, 295 368, 320 368", c: "#3b82f6" },
+            { d: "M 226 149 C 295 149, 295 368, 320 368", c: "#f59e0b" },
+            { d: "M 226 236 C 295 236, 295 368, 320 368", c: "#8b5cf6" },
+            { d: "M 226 323 C 290 323, 290 368, 320 368", c: "#38bdf8" },
+            { d: "M 226 410 C 290 410, 290 368, 320 368", c: "#22c55e" },
+            { d: "M 226 497 C 295 497, 295 368, 320 368", c: "#10b981" },
+            { d: "M 226 584 C 295 584, 295 368, 320 368", c: "#a78bfa" },
+            { d: "M 226 671 C 295 671, 295 368, 320 368", c: "#34d399" },
           ].map(({ d, c }, i) => (
             <React.Fragment key={`in-${i}`}>
-              <path d={d} stroke="rgba(255,255,255,0.12)" strokeWidth="2.2" />
-              <path d={d} stroke={c} strokeWidth="2.2" className="wire-signal" />
+              <path d={d} stroke="rgba(255,255,255,0.12)" strokeWidth="2" />
+              <path d={d} stroke={c} strokeWidth="2" className="wire-signal" />
             </React.Fragment>
           ))}
 
@@ -199,10 +204,15 @@ export default function V3Slide04() {
           AI EXHAUSTED
         </span>
 
-        {/* COL 1: INPUTS WITH REAL BRAND LOGOS */}
-        <MapNode x={118} y={140} label="Meta Ads API" sub="10+ Ad Accounts" icon={<MetaLogo size={26} />} />
-        <MapNode x={118} y={368} label="Landing Funnel" sub="UTM + Form Data" icon={<Globe className="h-5 w-5 text-[#c4b5fd]" />} />
-        <MapNode x={118} y={596} label="Razorpay" sub="Paid / Fail / Drop" icon={<RazorpayLogo size={24} />} />
+        {/* COL 1: 8 UNIVERSAL DATA SOURCES (Fits Any Company Worldwide!) */}
+        <MapNode x={118} y={62} h={64} label="Meta Ads API" sub="FB & IG Campaigns" icon={<MetaLogo size={24} />} />
+        <MapNode x={118} y={149} h={64} label="Google & YT Ads" sub="Search & Video" icon={<Globe className="h-5 w-5 text-[#fbbf24]" />} />
+        <MapNode x={118} y={236} h={64} label="LinkedIn / Ads" sub="B2B Lead Forms" icon={<Users className="h-5 w-5 text-[#a78bfa]" />} />
+        <MapNode x={118} y={323} h={64} label="Website & Funnels" sub="Forms + UTM" icon={<Globe className="h-5 w-5 text-[#38bdf8]" />} />
+        <MapNode x={118} y={410} h={64} label="Shopify / Woo" sub="Store Orders" icon={<CheckCircle2 className="h-5 w-5 text-[#22c55e]" />} />
+        <MapNode x={118} y={497} h={64} label="Razorpay / Stripe" sub="Cashfree & UPI" icon={<RazorpayLogo size={22} />} />
+        <MapNode x={118} y={584} h={64} label="Inbound Calls" sub="IVR & Direct CRM" icon={<PhoneCall className="h-5 w-5 text-[#c4b5fd]" />} />
+        <MapNode x={118} y={671} h={64} tone="core" label="Any Custom API" sub="Tally · SAP · Webhook" icon={<Cpu className="h-5 w-5 text-[#34d399]" />} />
 
         {/* COL 2: CENTRAL BRAIN */}
         <MapNode

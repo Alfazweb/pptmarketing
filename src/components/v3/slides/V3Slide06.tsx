@@ -55,34 +55,34 @@ const TAB_DATA: Record<
   },
   meta: {
     kpis: [
-      { k: "Total Meta Ad Spend", v: "₹2,52,261", d: "19 campaigns", c: "text-[#5b21b6]" },
-      { k: "Attributed Revenue", v: "₹2,53,933", d: "1.01x Direct · 1.6x Store", c: "text-[#059669]" },
-      { k: "Outbound Link Clicks", v: "9,820", d: "1.98% CTR · ₹25.69 CPC", c: "text-[#0a0b0f]" },
-      { k: "Verified Meta Buyers", v: "130 Paid", d: "31 failed · ₹1,940 CPA", c: "text-[#b91c1c]" },
+      { k: "Total Meta Ad Spend", v: "₹17,85,200", d: "42 active campaigns", c: "text-[#5b21b6]" },
+      { k: "Attributed Revenue", v: "₹42,84,500", d: "2.40x verified ROAS", c: "text-[#059669]" },
+      { k: "Outbound Link Clicks", v: "84,620", d: "2.14% CTR · ₹21.10 CPC", c: "text-[#0a0b0f]" },
+      { k: "Verified Meta Buyers", v: "1,840 Paid", d: "318 failed · ₹970 CPA", c: "text-[#b91c1c]" },
     ],
     funnelTitle: "Meta Ads Conversion Funnel",
     funnel: [
-      { l: "Impressions", v: "4,96,103", p: "100%", w: "100%", c: "bg-[#0a0b0f]" },
-      { l: "Link Clicks", v: "6,629", p: "1.34%", w: "72%", c: "bg-[#5b21b6]" },
-      { l: "Landing Page Views", v: "5,685", p: "85.8%", w: "60%", c: "bg-[#3b82f6]" },
-      { l: "Add-to-Cart / Checkout", v: "969", p: "17.0%", w: "34%", c: "bg-[#d97706]" },
-      { l: "Gateway Verified Buy", v: "130", p: "13.4%", w: "18%", c: "bg-[#059669]" },
+      { l: "Impressions", v: "39,54,200", p: "100%", w: "100%", c: "bg-[#0a0b0f]" },
+      { l: "Link Clicks", v: "84,620", p: "2.14%", w: "74%", c: "bg-[#5b21b6]" },
+      { l: "Landing Page Views", v: "72,940", p: "86.2%", w: "62%", c: "bg-[#3b82f6]" },
+      { l: "Add-to-Cart / Checkout", v: "2,592", p: "3.6%", w: "36%", c: "bg-[#d97706]" },
+      { l: "Gateway Verified Buy", v: "1,840", p: "71.0%", w: "24%", c: "bg-[#059669]" },
     ],
   },
   razorpay: {
     kpis: [
-      { k: "Gross Captured Vol.", v: "₹4,02,753", d: "274 captured · 367 orders", c: "text-[#059669]" },
-      { k: "Net Bank Settlement", v: "₹3,91,963", d: "97.3% reconciled", c: "text-[#5b21b6]" },
-      { k: "Fee + 18% GST", v: "₹10,790", d: "2.68% effective TDR", c: "text-[#d97706]" },
-      { k: "Auth Rate & Declines", v: "71.4%", d: "110 failed / 384 tries", c: "text-[#b91c1c]" },
+      { k: "Gross Captured Vol.", v: "₹42,84,500", d: "2,240 captured orders", c: "text-[#059669]" },
+      { k: "Net Bank Settlement", v: "₹41,69,100", d: "97.3% reconciled", c: "text-[#5b21b6]" },
+      { k: "Fee + 18% GST", v: "₹1,15,400", d: "2.69% effective TDR", c: "text-[#d97706]" },
+      { k: "Auth Rate & Declines", v: "86.4%", d: "318 failed / 2,592 tries", c: "text-[#b91c1c]" },
     ],
-    funnelTitle: "Payment Rail & Method Split",
+    funnelTitle: "Payment Rail & Decline Split",
     funnel: [
-      { l: "UPI Captured", v: "₹3,73.4k", p: "73%", w: "93%", c: "bg-[#5b21b6]" },
-      { l: "Cards Captured", v: "₹29.4k", p: "95%", w: "42%", c: "bg-[#059669]" },
-      { l: "UPI Timeouts", v: "722", p: "73.4%", w: "74%", c: "bg-[#ef4444]" },
-      { l: "Bank Declined", v: "121", p: "12.3%", w: "28%", c: "bg-[#f59e0b]" },
-      { l: "Insufficient Funds", v: "35", p: "3.6%", w: "14%", c: "bg-[#6b7280]" },
+      { l: "UPI Captured", v: "₹36.8L", p: "85.9%", w: "93%", c: "bg-[#5b21b6]" },
+      { l: "Cards Captured", v: "₹6.0L", p: "14.1%", w: "44%", c: "bg-[#059669]" },
+      { l: "UPI Timeouts", v: "218", p: "68.5%", w: "70%", c: "bg-[#ef4444]" },
+      { l: "Bank Declined", v: "64", p: "20.1%", w: "30%", c: "bg-[#f59e0b]" },
+      { l: "Insufficient Funds", v: "36", p: "11.3%", w: "16%", c: "bg-[#6b7280]" },
     ],
   },
 };
@@ -109,10 +109,10 @@ export default function V3Slide06() {
 
   return (
     <SlideFrame
-      section="Unified Command Center · Interactive Live Demo"
-      title="Meta Ads and Razorpay merged on one live screen"
-      subtitle="Click any tab or hover the graph to inspect exact daily revenue, Meta spend, failed attempts & leads."
-      num="07"
+      section="Proof · See It Live Right Now"
+      title="Stop opening 5 tabs to find out if today was profitable"
+      subtitle="Click any tab or hover the chart — verify exact Revenue, Net Bank Payout, Ad Spend, Failed Pool & Leads in 2 seconds."
+      num="08"
     >
       <div className="flex h-[710px] overflow-hidden rounded-2xl border border-[#e5e7eb] bg-[#fafafa] shadow-sm">
         {/* Sidebar */}
